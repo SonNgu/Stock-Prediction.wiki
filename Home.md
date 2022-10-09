@@ -9,3 +9,5 @@ Welcome to the Stock-Prediction wiki!
 [Task B.4 report.pdf](https://github.com/SonNgu/Stock-Prediction/files/9534830/Task.4.report.pdf)
 
 [Task B.5 report.pdf](https://github.com/SonNgu/Stock-Prediction/files/9739033/Task.5.report.pdf)
+
+[Task B.6 report.pdf](https://github.com/SonNgu/Stock-Prediction/files/9741540/Task.6.report.pdf)
